@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f0dc">
+  <title>Étienne's Ear Piercing Ceremony</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <div class="topline"><span>✦ A FAMILY CELEBRATION ✦</span><button id="musicBtn" class="music-btn" type="button" aria-pressed="false">♫ Music: Off</button></div>
+
+    <section id="welcome" class="screen welcome-screen">
+      <div class="ornament">❧</div>
+      <p class="eyebrow">With the blessings of our elders</p>
+      <h1>You're Invited</h1>
+      <p class="intro">to celebrate a beautiful milestone in</p>
+      <div class="name-script">Étienne's</div>
+      <h2>EAR PIERCING CEREMONY</h2>
+      <p class="welcome-date">28 January 2027 · 7:30 PM</p>
+      <button id="openBtn" class="gold-button" type="button">Open your invitation <span>↗</span></button>
+      <p class="tiny-note">A little celebration, a lifetime of memories.</p>
+    </section>
+
+    <section id="scratchScreen" class="screen scratch-screen hidden" aria-label="Scratch to reveal the date">
+      <p class="eyebrow">A little surprise for you</p>
+      <h2>Scratch to Reveal</h2>
+      <p class="muted">Use your finger to gently scratch the heart.</p>
+      <div class="scratch-wrap">
+        <div class="reveal-under">
+          <span class="reveal-label">SAVE THE DATE</span>
+          <strong>28 JANUARY<br>2027</strong>
+          <small>7:30 PM – 9:00 PM</small>
+        </div>
+        <canvas id="scratchCanvas" aria-label="Scratch the heart to reveal the event date"></canvas>
+      </div>
+      <button id="revealBtn" class="text-button" type="button">Reveal the date</button>
+      <button id="continueBtn" class="gold-button hidden" type="button">View the invitation →</button>
+    </section>
+
+    <section id="invitation" class="screen invitation-screen hidden">
+      <div class="card-frame">
+        <div class="floral">✿　❀　✿</div>
+        <p class="eyebrow">With immense joy, we invite you</p>
+        <p class="small-caps">TO THE AUSPICIOUS</p>
+        <h1 class="event-title">Ear Piercing<br>Ceremony</h1>
+        <div class="portrait-frame"><img src="assets/etienne-photo.jpg" alt="Étienne, the little star of the celebration"></div>
+        <h2 class="child-name">Étienne</h2>
+        <p class="parents">Son of Gur prasad &amp; Sivasankari<br><span>alias Yogeswari</span></p>
+        <div class="divider">❦</div>
+        <p class="invitation-copy">Your gracious presence and blessings<br>will make this occasion more special.</p>
+
+        <div class="details-grid">
+          <div class="detail-box"><span class="detail-icon">▣</span><b>DATE</b><strong>Thursday<br>28 January 2027</strong></div>
+          <div class="detail-box"><span class="detail-icon">◷</span><b>TIME</b><strong>7:30 PM – 9:00 PM</strong></div>
+          <div class="detail-box venue-box"><span class="detail-icon">⌖</span><b>VENUE</b><strong>Hotel Jayaram<br>Mathura Hall, 3rd Floor<br>Kamaraj Salai, Puducherry</strong></div>
+        </div>
+
+        <div class="family-section">
+          <h3>With the blessings of our grandparents</h3>
+          <p>K. Ramesh · S. Jothilakshmi<br>S. Candan · C. Gangamani</p>
+        </div>
+        <div class="family-section">
+          <h3>Uncle</h3><p>C. Ajay Gautham</p>
+          <h3>Aunt &amp; Family</h3><p>J. Yogaraja · Y. Karthiga · Y. Hadhyamahir​a</p>
+        </div>
+        <p class="closing">Family, relatives and friends — we look forward to celebrating with you!</p>
+        <div class="floral bottom-floral">✿　❀　✿</div>
+      </div>
+      <div class="action-row">
+        <a class="gold-button link-button" href="https://www.google.com/maps/search/?api=1&query=Hotel+Jayaram+Mathura+Hall+Kamaraj+Salai+Puducherry" target="_blank" rel="noopener">Open Google Maps ↗</a>
+        <a class="outline-button" href="https://wa.me/919344789265?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Etienne%27s%20Ear%20Piercing%20Ceremony." target="_blank" rel="noopener">Contact family on WhatsApp</a>
+      </div>
+      <p class="footer-note">Made with love for Étienne ♡</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
